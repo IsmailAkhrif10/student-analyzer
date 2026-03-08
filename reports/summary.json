@@ -1,0 +1,60 @@
+{
+    "general_statistics": {
+        "mean_average": 6.88,
+        "max_average": 9.67,
+        "min_average": 4.0
+    },
+    "top_student": {
+        "name": "Lucia",
+        "average": 9.67
+    },
+    "passed_students": 7,
+    "failed_students": 1,
+    "subject_means": {
+        "math": 6.5,
+        "physics": 6.62,
+        "programming": 7.5
+    },
+    "ranking": [
+        {
+            "position": 1,
+            "name": "Lucia",
+            "average": 9.67
+        },
+        {
+            "position": 2,
+            "name": "Carlos",
+            "average": 9.33
+        },
+        {
+            "position": 3,
+            "name": "Ana",
+            "average": 8.0
+        },
+        {
+            "position": 4,
+            "name": "Sofia",
+            "average": 7.67
+        },
+        {
+            "position": 5,
+            "name": "Youssef",
+            "average": 6.0
+        },
+        {
+            "position": 6,
+            "name": "Luis",
+            "average": 5.33
+        },
+        {
+            "position": 7,
+            "name": "Maria",
+            "average": 5.0
+        },
+        {
+            "position": 8,
+            "name": "Pablo",
+            "average": 4.0
+        }
+    ]
+}
